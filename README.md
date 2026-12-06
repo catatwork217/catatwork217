@@ -2,7 +2,7 @@
 
 **Product Owner, Scrum Master, Security+, Cybersecurity certified Professional** with a passion for Linux, data and cybersecurity, systems integration and authentication methods.
 
-💻 Industries: Quick service, Convenience, Healthcare, Workforce Applications, GRC, Proprietary AI Tech, Above-the-store food industry customer facing and internal applications  
+💻 Industries: Food/Restaurant digital CX and UIUX, Quick service, Convenience, Healthcare, Workforce Applications, GRC, Proprietary AI Tech, Above-the-store food industry customer facing and internal applications  
 🛠️ Current Certifications: Cybersecurity through ISC2, Security+ through CompTIA, Professional Scrum Product Owner & Scrum Master through scrum.org
 🌱 Passionate about ethical tech, inclusive design, and open education  
 🔁 Advocating for agile transformation and accessible system design
