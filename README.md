@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Cathrin! (she/her)
 
-**Digital Product Owner (PSPO I, PSM I) | Scrum Master | Security+ | ISC2 Certified in Cybersecurity (CC)** with a passion for Linux, data and cybersecurity, systems integration and authentication methods.
+**Digital Product Owner (PSPO I, PSM I) | Scrum Master | Security+ | ISC2 Certified in Cybersecurity (CC)** with a passion for Product discovery, Linux, data-driven personalization, APIs, and systems integration.
 
 - 💻 Industries: QSR CX Pipeline, Healthcare, Distributed edge AI/ML solutions, Convenience retail industries, Workforce Applications, GRC, Proprietary AI Tech, Above-the-store food industry customer facing and internal applications  
 - 🛠️ Current Certifications: [Certified in Cybersecurity (CC)](https://www.isc2.org/) through ISC2, Security+ (CE) through CompTIA, Professional Scrum Product Owner & Scrum Master through [Scrum.org](https://scrum.org)
